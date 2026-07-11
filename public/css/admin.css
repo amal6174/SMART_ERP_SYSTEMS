@@ -1,0 +1,243 @@
+/*=============================
+    Smart ERP Admin Dashboard
+==============================*/
+
+body{
+    background:#f4f7fe;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/*===============
+   Sidebar
+================*/
+
+.sidebar{
+    background:#1e293b;
+    width:260px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+    overflow-y:auto;
+    transition:.3s;
+}
+
+.sidebar h3{
+    color:#fff;
+    padding:20px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.sidebar .nav-link{
+
+    color:#cbd5e1;
+    margin:5px 10px;
+    border-radius:10px;
+    transition:.3s;
+    font-size:15px;
+}
+
+.sidebar .nav-link:hover{
+
+    background:#2563eb;
+    color:#fff;
+}
+
+.sidebar .nav-link.active{
+
+    background:#2563eb;
+    color:#fff;
+}
+
+/*===============
+ Main
+================*/
+
+.main{
+
+    margin-left:260px;
+    min-height:100vh;
+}
+
+/*===============
+ Navbar
+================*/
+
+.navbar{
+
+    background:#fff;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.navbar .form-control{
+
+    border-radius:30px;
+}
+
+.navbar .btn{
+
+    border-radius:30px;
+}
+
+/*===============
+ Cards
+================*/
+
+.card{
+
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+}
+
+.card h2{
+
+    font-weight:700;
+}
+
+.card i{
+
+    transition:.3s;
+}
+
+.card:hover i{
+
+    transform:scale(1.2);
+}
+
+/*===============
+ Dashboard Icons
+================*/
+
+.text-primary i{
+
+    color:#2563eb;
+}
+
+.text-success i{
+
+    color:#16a34a;
+}
+
+.text-warning i{
+
+    color:#f59e0b;
+}
+
+.text-danger i{
+
+    color:#ef4444;
+}
+
+/*===============
+ Tables
+================*/
+
+.table{
+
+    margin-bottom:0;
+}
+
+.table thead{
+
+    background:#2563eb;
+    color:#fff;
+}
+
+.table-hover tbody tr:hover{
+
+    background:#f1f5f9;
+}
+
+/*===============
+ List Group
+================*/
+
+.list-group-item{
+
+    border:none;
+    padding:15px;
+}
+
+.list-group-item:hover{
+
+    background:#f8fafc;
+}
+
+/*===============
+ Badge
+================*/
+
+.badge{
+
+    padding:7px 12px;
+    border-radius:30px;
+}
+
+/*===============
+ Footer
+================*/
+
+footer{
+
+    background:#fff;
+    border-top:1px solid #e5e7eb;
+}
+
+/*===============
+ Scrollbar
+================*/
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+    border-radius:20px;
+}
+
+/*===============
+ Responsive
+================*/
+
+@media(max-width:991px){
+
+.sidebar{
+
+    margin-left:-260px;
+}
+
+.sidebar.active{
+
+    margin-left:0;
+}
+
+.main{
+
+    margin-left:0;
+}
+
+}
+
+@media(max-width:768px){
+
+.card{
+
+    margin-bottom:20px;
+}
+
+.navbar form{
+
+    display:none;
+}
+
+}
